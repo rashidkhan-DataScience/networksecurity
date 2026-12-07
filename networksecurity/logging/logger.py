@@ -3,7 +3,7 @@ import os
 from datetime import datetime
 
 TIMESTAMP = f"{datetime.now().strftime('%m_%d_%Y_%H_%M_%S')}"
-logs_dir = os.path.join(os.getcwd(), f"{TIMESTAMP}")
+logs_dir = os.path.join(os.getcwd(),'logs', f"{TIMESTAMP}")
 os.makedirs(logs_dir, exist_ok=True)
 
 LOG_FILE = f'{TIMESTAMP}.log'
