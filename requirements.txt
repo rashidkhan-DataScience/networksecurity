@@ -6,7 +6,7 @@ pymongo
 certifi
 pymongo
 pyaml
-dill
 pickle
+mlflow
 
 ## -e .
