@@ -26,7 +26,6 @@ ca = certifi.where()
 from dotenv import load_dotenv
 load_dotenv()
 mongo_db_url = os.getenv('MONGO_DB_URL')
-print(mongo_db_url)
 
 client = pymongo.MongoClient(mongo_db_url,tlsCAFile=ca)
 database = client[DATA_INGESTION_DATABASE_NAME]
@@ -80,4 +79,4 @@ async def predict_route(request:Request,file:UploadFile=File(...)):
         raise NetworkSecurityException(e,sys)
 
 if __name__ == "__main__":
-    app_run(app,host="localhost",port=8001)
+    app_run(app,host="0.0.0.0",port=8080)
