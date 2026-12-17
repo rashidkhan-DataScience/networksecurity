@@ -5,6 +5,7 @@ scikit-learn
 pymongo
 certifi
 pymongo
+xgboost
 pyaml
 mlflow
 fastapi
