@@ -5,7 +5,6 @@ from sklearn.metrics import r2_score
 import yaml
 import os,sys
 import numpy as np
-import dill
 import pickle
 
 def read_yaml_file(file_path:str)->dict:
