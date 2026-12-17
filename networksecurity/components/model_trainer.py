@@ -13,7 +13,6 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import GradientBoostingClassifier,AdaBoostClassifier
 from sklearn.linear_model import LogisticRegression
-from xgboost import XGBClassifier
 import mlflow
 import warnings
 warnings.filterwarnings('ignore')
@@ -48,7 +47,6 @@ class ModelTrainer:
                 'Random Forest' : RandomForestClassifier(verbose=1),
                 'Gradient Boosting':GradientBoostingClassifier(verbose=1),
                 'Adaboost' : AdaBoostClassifier(),
-                'XG Boost' : XGBClassifier(tree_method='hist',device='cpu',n_jobs=-1)
             }
 
             params = {
@@ -66,9 +64,6 @@ class ModelTrainer:
                 'Adaboost' : {'learning_rate':[0.1,0.01,0.05,0.001],
                                'n_estimators':[8,16,24,32,64,128,256],
                                },
-                'XG Boost' : {'booster': ['gbtree','dart'],
-                               'verbosity':[2],
-                               }
             }
             model_report:dict=evaluate_models(X_train=X_train,y_train=y_train,X_test=X_test,y_test=y_test,models=models,params=params)
 

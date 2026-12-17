@@ -4,7 +4,6 @@ numpy
 scikit-learn
 pymongo
 certifi
-xgboost
 PyYAML
 mlflow
 fastapi
