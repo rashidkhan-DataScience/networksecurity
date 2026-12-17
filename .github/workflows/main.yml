@@ -8,7 +8,7 @@ permissions:
         id-token: write
         contents: read
 jobs:
-    intergration:
+    integration:
         name: Continous Integration
         runs-on: ubuntu-latest
         steps:
@@ -20,3 +20,29 @@ jobs:
             
             - name: Run unit tests
               run : echo "Running unit tests"
+
+    build-and-push-ecr-image:
+        name: Continous Delivery
+        needs: integration
+        runs-on: ubutu-latest
+        steps:
+            - name: Checkout Code
+              uses: actions/checkout@v3
+
+            - name: Install Utilities
+              run: |
+                sudo apt-get update
+                sudo apt-get install -y jq unzip
+            
+            - name: Configure AWS Credentials
+              uses: aws-actions/configure-aws-credentials@v1
+              with:
+                aws-access-key: ${{secrets.AWS_ACCESS_KEY}}
+                aws-secret-key: ${{secrets.AWS_SECRET_KEY}}
+                aws-region: ${{secrets.AWS_REGION}}
+
+            - name: Login to Amazon ECR
+              id: login-ecr
+              uses: aws-actions/amazon-ecr-login@v1
+              
+            
