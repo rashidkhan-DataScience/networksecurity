@@ -1,0 +1,44 @@
+[2026-12-16 00:57:26,100] 34 root - INFO - Start data ingestion
+[2026-12-16 00:57:38,108] 57 root - INFO - Performed train-test split on dataframe
+[2026-12-16 00:57:38,108] 58 root - INFO - Exited the split_data_as_train_test
+[2026-12-16 00:57:38,108] 62 root - INFO - Exporting to train-test file path
+[2026-12-16 00:57:38,180] 66 root - INFO - Exported training and testing data to directory sucessfully
+[2026-12-16 00:57:38,181] 37 root - INFO - Data Ingestion completed and arrtifact
+[2026-12-16 00:57:38,190] 47 root - INFO - Initiate data validation
+[2026-12-16 00:57:38,245] 31 root - INFO - Required numvber of columns: 31
+[2026-12-16 00:57:38,245] 32 root - INFO - Dataframe has columns : 31
+[2026-12-16 00:57:38,245] 31 root - INFO - Required numvber of columns: 31
+[2026-12-16 00:57:38,246] 32 root - INFO - Dataframe has columns : 31
+[2026-12-16 00:57:38,434] 58 root - INFO - Initiate data transformation
+[2026-12-16 00:57:38,434] 48 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2026-12-16 00:57:38,435] 50 root - INFO - Starting data transformation
+[2026-12-16 00:57:38,460] 36 root - INFO - Entered get_data_transformation_object method of Transformation Class
+[2026-12-16 00:57:38,460] 39 root - INFO - Initialize KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-12-16 00:57:38,471] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 00:57:38,473] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 00:57:38,476] 68 root - INFO - Initiate model training
+[2026-12-16 01:06:57,203] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 01:06:57,244] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 01:06:57,282] 102 root - INFO - Model Trainer Artifact : ModelTrainerArtifact(trained_model_file_path='Artifacts\\12_16_2026_00_57_18\\model_trainer\\trainer_model\\model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.991374936580416, precision_score=0.9894672878266153, recall_score=0.9932899552663684), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9739060618225612, precision_score=0.9688498402555911, recall_score=0.9790153349475383))
+[2026-12-16 01:56:46,479] 34 root - INFO - Start data ingestion
+[2026-12-16 01:56:58,386] 57 root - INFO - Performed train-test split on dataframe
+[2026-12-16 01:56:58,386] 58 root - INFO - Exited the split_data_as_train_test
+[2026-12-16 01:56:58,386] 62 root - INFO - Exporting to train-test file path
+[2026-12-16 01:56:58,458] 66 root - INFO - Exported training and testing data to directory sucessfully
+[2026-12-16 01:56:58,458] 37 root - INFO - Data Ingestion completed and arrtifact
+[2026-12-16 01:56:58,468] 47 root - INFO - Initiate data validation
+[2026-12-16 01:56:58,522] 31 root - INFO - Required numvber of columns: 31
+[2026-12-16 01:56:58,522] 32 root - INFO - Dataframe has columns : 31
+[2026-12-16 01:56:58,523] 31 root - INFO - Required numvber of columns: 31
+[2026-12-16 01:56:58,523] 32 root - INFO - Dataframe has columns : 31
+[2026-12-16 01:56:58,706] 58 root - INFO - Initiate data transformation
+[2026-12-16 01:56:58,706] 48 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2026-12-16 01:56:58,706] 50 root - INFO - Starting data transformation
+[2026-12-16 01:56:58,731] 36 root - INFO - Entered get_data_transformation_object method of Transformation Class
+[2026-12-16 01:56:58,732] 39 root - INFO - Initialize KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-12-16 01:56:58,742] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 01:56:58,744] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 01:56:58,747] 68 root - INFO - Initiate model training
+[2026-12-16 02:06:37,040] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 02:06:37,055] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-16 02:06:37,067] 102 root - INFO - Model Trainer Artifact : ModelTrainerArtifact(trained_model_file_path='Artifacts\\12_16_2026_00_57_18\\model_trainer\\trainer_model\\model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.9913836796756209, precision_score=0.9884778653729533, recall_score=0.9943066287108581), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9734513274336283, precision_score=0.9703287890938251, recall_score=0.976594027441485))

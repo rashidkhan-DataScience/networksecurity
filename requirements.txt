@@ -8,5 +8,6 @@ pymongo
 pyaml
 pickle
 mlflow
-
+fastapi
+uvicorn
 ## -e .

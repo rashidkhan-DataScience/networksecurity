@@ -19,9 +19,9 @@ import warnings
 warnings.filterwarnings('ignore')
 
 class ModelTrainer:
-    def __init__(self,model_trainer_comfig:ModelTrainerConfig,data_transformation_artifact:DataTransformationArtifact):
+    def __init__(self,model_trainer_config:ModelTrainerConfig,data_transformation_artifact:DataTransformationArtifact):
         try:
-            self.model_trainer_config = model_trainer_comfig
+            self.model_trainer_config = model_trainer_config
             self.data_transformation_artifact = data_transformation_artifact
         except Exception as e:
             raise NetworkSecurityException(e,sys)
@@ -87,11 +87,13 @@ class ModelTrainer:
             self.track_mlflow(best_model,classification_test_metric)
 
             preprocessor = load_object(self.data_transformation_artifact.transformed_object_file_path)
-            model_dir_path = os.path.dirname(self.data_transformation_artifact.transformed_object_file_path)
+            model_dir_path = os.path.dirname(self.model_trainer_config.trained_model_file_path)
             os.makedirs(model_dir_path,exist_ok=True)
 
             Network_Model = NetworkModel(preprocessor,best_model)
             save_object(self.model_trainer_config.trained_model_file_path,Network_Model)
+
+            save_object('final_model/model.pkl',best_model)
 
             model_trainer_artifact = ModelTrainerArtifact(self.model_trainer_config.trained_model_file_path,
                                  classification_train_metric,

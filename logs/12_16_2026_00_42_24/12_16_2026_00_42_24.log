@@ -1,0 +1,12 @@
+[2026-12-16 00:45:41,003] 34 root - INFO - Start data ingestion
+[2026-12-16 00:45:53,301] 57 root - INFO - Performed train-test split on dataframe
+[2026-12-16 00:45:53,301] 58 root - INFO - Exited the split_data_as_train_test
+[2026-12-16 00:45:53,301] 62 root - INFO - Exporting to train-test file path
+[2026-12-16 00:45:53,376] 66 root - INFO - Exported training and testing data to directory sucessfully
+[2026-12-16 00:45:53,376] 37 root - INFO - Data Ingestion completed and arrtifact
+[2026-12-16 00:45:53,396] 47 root - INFO - Initiate data validation
+[2026-12-16 00:45:53,456] 31 root - INFO - Required numvber of columns: 31
+[2026-12-16 00:45:53,456] 32 root - INFO - Dataframe has columns : 31
+[2026-12-16 00:45:53,456] 31 root - INFO - Required numvber of columns: 31
+[2026-12-16 00:45:53,456] 32 root - INFO - Dataframe has columns : 31
+[2026-12-16 00:45:53,680] 47 root - INFO - Initiate data validation

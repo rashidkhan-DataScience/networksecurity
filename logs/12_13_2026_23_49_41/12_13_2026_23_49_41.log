@@ -1,0 +1,26 @@
+[2026-12-13 23:49:51,556] 15 root - INFO - Testing Data Ingestion
+[2026-12-13 23:49:51,557] 19 root - INFO - Initiate Data Ingestion
+[2026-12-13 23:50:03,648] 57 root - INFO - Performed train-test split on dataframe
+[2026-12-13 23:50:03,648] 58 root - INFO - Exited the split_data_as_train_test
+[2026-12-13 23:50:03,649] 62 root - INFO - Exporting to train-test file path
+[2026-12-13 23:50:03,700] 66 root - INFO - Exported training and testing data to directory sucessfully
+[2026-12-13 23:50:03,701] 23 root - INFO - Data Initiation Completed
+[2026-12-13 23:50:03,701] 24 root - INFO - Initiating Data Validation
+[2026-12-13 23:50:03,812] 31 root - INFO - Required numvber of columns: 31
+[2026-12-13 23:50:03,812] 32 root - INFO - Dataframe has columns : 31
+[2026-12-13 23:50:03,814] 31 root - INFO - Required numvber of columns: 31
+[2026-12-13 23:50:03,815] 32 root - INFO - Dataframe has columns : 31
+[2026-12-13 23:50:03,940] 28 root - INFO - Data Validation Completed
+[2026-12-13 23:50:03,940] 31 root - INFO - Data Transformation has started
+[2026-12-13 23:50:03,940] 48 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2026-12-13 23:50:03,940] 50 root - INFO - Starting data transformation
+[2026-12-13 23:50:03,960] 36 root - INFO - Entered get_data_transformation_object method of Transformation Class
+[2026-12-13 23:50:03,960] 39 root - INFO - Initialize KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-12-13 23:50:03,969] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-13 23:50:03,971] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-13 23:50:03,974] 36 root - INFO - Data Transformation has Completed
+[2026-12-13 23:50:03,974] 39 root - INFO - Model Training Started
+[2026-12-13 23:57:34,120] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-13 23:57:34,124] 48 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-13 23:57:34,126] 102 root - INFO - Model Trainer Artifact : ModelTrainerArtifact(trained_model_file_path='Artifacts\\12_13_2026_23_49_43\\model_trainer\\trainer_model\\model.pkl', train_metric_artifact=ClassificationMetricArtifact(f1_score=0.9884099227328182, precision_score=0.9852047020672882, recall_score=0.9916360669114647), test_metric_artifact=ClassificationMetricArtifact(f1_score=0.9743589743589743, precision_score=0.96484375, recall_score=0.9840637450199203))
+[2026-12-13 23:57:34,127] 43 root - INFO - Model Training Artifact Created
