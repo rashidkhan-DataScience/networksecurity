@@ -4,10 +4,9 @@ numpy
 scikit-learn
 pymongo
 certifi
-pymongo
 xgboost
-pyaml
+PyYAML
 mlflow
 fastapi
 uvicorn
-## -e .
+-e .
