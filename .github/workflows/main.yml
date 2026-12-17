@@ -1,2 +1,22 @@
-name:workflow
+name: workflow
 on:
+    push:
+        branches: [main]
+        paths-ignore: [README.md]
+
+permissions:
+        id-token: write
+        contents: read
+jobs:
+    intergration:
+        name: Continous Integration
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout Code
+              uses: actions/checkout@v3
+
+            - name: Lint Code
+              run: echo "Linting Repository"
+            
+            - name: Run unit tests
+              run : echo "Running unit tests"
