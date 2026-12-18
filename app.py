@@ -1,5 +1,6 @@
 import os
 import sys
+from pathlib import Path
 import pymongo
 import pandas as pd
 
@@ -59,7 +60,7 @@ async def train_route():
 async def predict_route(request:Request,file:UploadFile=File(...)):
     try:
         df = pd.read_csv(file.file)
-        preprocessor = load_object("final_model\preprocessor.pkl")
+        preprocessor = load_object("final_model/preprocessor.pkl")
         model = load_object("final_model/model.pkl")
         network_model = NetworkModel(preprocessor,model)
         print(df.iloc[0])
